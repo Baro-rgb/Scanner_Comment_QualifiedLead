@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "QualifiedLead - Scrape Comments",
+    "description": ""
+  },
+  "extDescription": {
+  "message": "Extract Facebook post reactions and export the user list to QualifiedLead system.",
+    "description": ""
+  }
+}
